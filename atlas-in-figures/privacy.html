@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Atlas in Figures</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Privacy Policy</h1>
+  <p class="tag">Atlas in Figures · Effective 13 December 2026</p>
+</header>
+<main>
+  <section>
+    <h2>1. Who we are and what this covers</h2>
+    <p>This policy covers the <strong>Atlas in Figures</strong> app (the "App"), an internal tool operated by KAIRO Labs for its own
+    YouTube channel, Atlas in Figures. The only user of the App is the owner of that channel. The App is not offered to the public.</p>
+    <p><strong>The App uses YouTube API Services.</strong> By using the App you also agree to the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a> (<a href="http://www.google.com/policies/privacy">http://www.google.com/policies/privacy</a>).</p>
+  </section>
+  <section>
+    <h2>2. What data the App accesses</h2>
+    <p>With the channel owner's permission (Google OAuth), the App requests only these permissions:</p>
+    <ul>
+      <li><code>youtube.upload</code> — to upload videos produced by KAIRO Labs to the Atlas in Figures channel, with title, description, tags and privacy setting;</li>
+      <li><code>youtube.readonly</code> — to read the authorized channel's ID and name, so the App can confirm it is connected to the correct channel before doing anything, and to read the status of videos it uploaded;</li>
+      <li><code>yt-analytics.readonly</code> — to read the channel's own aggregated YouTube Analytics reports (for example views, watch time, average view duration, subscribers gained).</li>
+    </ul>
+    <p>The App does not request or store YouTube or Google passwords, does not read comments, messages or other channels' data,
+    and has no permission to delete videos.</p>
+  </section>
+  <section>
+    <h2>3. How the data is used</h2>
+    <ul>
+      <li>Channel ID: compared with the single allowed channel ID. If it does not match, the App stops, revokes the authorization and stores nothing.</li>
+      <li>Video IDs and upload status: used to avoid uploading the same video twice and to confirm an upload finished.</li>
+      <li>Analytics statistics: used only to decide which topics and formats to make next and to check video quality.</li>
+    </ul>
+    <p>The data is not sold, not used for advertising, and not shared with third parties, except where required by law.
+    The App's use of information received from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  </section>
+  <section>
+    <h2>4. Where the data is stored</h2>
+    <ul>
+      <li><strong>OAuth refresh token</strong>: stored as an encrypted secret in GitHub Actions (the service that runs the App on a schedule) and in a private folder on the operator's computer. It is kept only while the App is authorized.</li>
+      <li><strong>Access tokens</strong>: valid for about one hour and not saved.</li>
+      <li><strong>Data obtained from YouTube API Services</strong> (video IDs, upload status, analytics statistics): stored only in a private folder that only KAIRO Labs can access. It is never stored in public code repositories and is not written to logs.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>5. How long the data is kept, refreshed and deleted</h2>
+    <ul>
+      <li><strong>Authorization check</strong>: the App checks on a daily schedule, and in any case at least every 30 days, that its authorization is still valid. It does not store YouTube API data unless authorization was confirmed within the last 30 days, and if authorization cannot be confirmed for 30 days, all stored YouTube API data is deleted.</li>
+      <li><strong>Analytics statistics</strong> (views, watch time and similar figures): kept for at most 12 months, then deleted automatically.</li>
+      <li><strong>Other YouTube API data</strong> (such as video IDs, titles and status): refreshed from YouTube or deleted within 30 days of being obtained.</li>
+      <li><strong>If access is revoked or expires</strong>: the App stops using the token, notifies the operator, and deletes all stored YouTube API data no later than 7 days after the authorization stopped working.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>6. Deleting data and revoking access</h2>
+    <p>The channel owner can ask KAIRO Labs to delete all data the App has stored (see Contact). It is deleted within 7 days; on request,
+    the App's token is also revoked. Deleting the App's stored data does not change or delete anything on YouTube: videos and data on
+    YouTube are managed in YouTube itself (for example YouTube Studio).</p>
+    <p>Access can also be revoked at any time via the Google security settings page:
+    <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.</p>
+  </section>
+  <section>
+    <h2>7. Cookies and devices</h2>
+    <p>The App and this website do not set cookies and do not collect information from visitors' devices.
+    This website is hosted by GitHub Pages; GitHub may process technical data such as IP addresses as described in the
+    <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.
+    The App does not allow third parties to serve content or advertisements.</p>
+  </section>
+  <section>
+    <h2>8. Changes and contact</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.
+    Contact: please open an issue at <a href="https://github.com/Kairolabss/kairolabss.github.io/issues">github.com/Kairolabss/kairolabss.github.io/issues</a>.</p>
+  </section>
+  <p><a href="index.html">← Atlas in Figures</a> · <a href="terms.html">Terms of Service</a></p>
+</main>
+</body>
+</html>
